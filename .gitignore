@@ -105,3 +105,7 @@ dist
 
 # TernJS port file
 .tern-port
+.terraform
+.terraform*
+terraform.tfstate
+terraform.tfstate*
